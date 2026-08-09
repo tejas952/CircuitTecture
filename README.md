@@ -2,6 +2,13 @@
 
 A full-stack IoT and microcontroller circuit simulator with an interactive, canvas-based visual editor, real-time simulation engine, C++/MicroPython transpilation, code editor, WebSocket multiplayer, and administrative tools.
 
+
+first method (if doesnt work npm dev )
+1.go to terminala and in terminal ,command promth
+2. then in command promth run "cd workspace"
+3.then run "npm rebuild" and then "npm start"
+4. then you can run this 
+
 ## Quick Start / Local Dev Setup
 
 ```bash
